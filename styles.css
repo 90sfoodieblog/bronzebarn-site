@@ -352,3 +352,5 @@ footer.yr-foot .yr-payrow{margin:14px 0 0}
 .yr-logomark{width:44px!important;height:44px!important}.yr-photo{object-fit:contain!important;background:#fff}
 /*fix3*/
 .yr-art img,.yr-photo,img.yr-photo{object-fit:contain!important;background:#fff}
+/*fix5*/
+.yr-ribbon{font-size:.58rem!important;letter-spacing:.02em!important;padding:4px 34px!important}
