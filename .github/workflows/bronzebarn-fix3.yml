@@ -14,8 +14,8 @@ jobs:
           import pathlib, re
           css=pathlib.Path('styles.css'); t=css.read_text()
           add="
-.yr-art img,.yr-photo,img.yr-photo{object-fit:contain!important;background:#fff}
-"
+          .yr-art img,.yr-photo,img.yr-photo{object-fit:contain!important;background:#fff}
+          "
           if 'fix3' not in t: css.write_text(t+"/*fix3*/"+add)
           for f in pathlib.Path('.').glob('*.html'):
               s=f.read_text(errors='ignore'); o=s
