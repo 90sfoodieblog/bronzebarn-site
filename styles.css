@@ -350,3 +350,5 @@ footer.yr-foot .yr-payrow{margin:14px 0 0}
 @media(min-width:821px){.yr-bar{flex-wrap:nowrap;gap:12px}nav.yr-nav{flex-wrap:nowrap;margin-left:0}nav.yr-nav a{padding:9px 7px;font-size:.85rem;white-space:nowrap}.yr-utils{flex:none}.yr-logo{flex:none;font-size:1.25rem}}
 /*fix2*/
 .yr-logomark{width:44px!important;height:44px!important}.yr-photo{object-fit:contain!important;background:#fff}
+/*fix3*/
+.yr-art img,.yr-photo,img.yr-photo{object-fit:contain!important;background:#fff}
